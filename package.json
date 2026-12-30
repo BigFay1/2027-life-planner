@@ -1,0 +1,15 @@
+{
+  "name": "2027-life-planner",
+  "version": "1.0.0",
+  "description": "Habits, goals, health, finances and content in one focused daily view.",
+  "private": false,
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "python": ">=3.9"
+  }
+}
